@@ -1,0 +1,658 @@
+{
+  "dataset": "gas",
+  "synthetic": false,
+  "sessions": [
+    {
+      "log": "gas3_s1.log",
+      "session": 0,
+      "dataset": "gas",
+      "synthetic": false,
+      "tconv_us": 532.0,
+      "n_samples": 1318529,
+      "gap_gt_1p5tconv": 882,
+      "fast_lt_0p5tconv": 0,
+      "logger_T_last": [
+        1317473,
+        863,
+        0,
+        0
+      ],
+      "V_bus_mean": 4.894366247755835,
+      "V_bus_range": [
+        4.892,
+        4.9
+      ],
+      "P_idle_W": [
+        0.18946773829974564,
+        0.19124530486555996,
+        0.19220367729858634,
+        0.1926866572131963,
+        0.19268522549770242,
+        0.1933247187284593,
+        0.1933247187284593,
+        0.19316790090166364,
+        0.19316677369681842,
+        0.19316958307942467,
+        0.1931689426191912,
+        0.19331988365400601,
+        0.19332204715123408,
+        0.19317099169391588,
+        0.19316677369681842,
+        0.19316677369681842,
+        0.19316677369681842
+      ],
+      "P_idle_drift_rel": 0.0200092091221224,
+      "P_sleep_W": 0.02510645220531835,
+      "clock": {
+        "slope": 0.9999673281505504,
+        "offset_s": 6.0697216047258875,
+        "resid_max_us": 53.131576688514315,
+        "dur_mismatch_max_us": 65.99999997547457
+      },
+      "n_low_snr": 0,
+      "marker_edges_before_dut_hdr": 0,
+      "vbus_samples_before_dut_hdr": 458,
+      "vbus_first_samples_dropped": 18,
+      "t_dut_hdr_s": 11.427776
+    },
+    {
+      "log": "gas3_s2.log",
+      "session": 1,
+      "dataset": "gas",
+      "synthetic": false,
+      "tconv_us": 532.0,
+      "n_samples": 1322396,
+      "gap_gt_1p5tconv": 870,
+      "fast_lt_0p5tconv": 0,
+      "logger_T_last": [
+        1320996,
+        852,
+        0,
+        0
+      ],
+      "V_bus_mean": 4.888595460956533,
+      "V_bus_range": [
+        4.88,
+        4.892
+      ],
+      "P_idle_W": [
+        0.18771612965248916,
+        0.19012190193098386,
+        0.19108421084238175,
+        0.19204651975377962,
+        0.1925276742094786,
+        0.19300882866517752,
+        0.19300882866517752,
+        0.19316581523421736,
+        0.19364343529546324,
+        0.19348998312087648,
+        0.19348998312087648,
+        0.19349175532350968,
+        0.19348998312087648,
+        0.19349177631435666,
+        0.19348998312087648,
+        0.19362456211955809,
+        0.19316677369681842
+      ],
+      "P_idle_drift_rel": 0.03077654442681986,
+      "P_sleep_W": 0.024865678105760326,
+      "clock": {
+        "slope": 0.999967362841957,
+        "offset_s": 8.264295955583462,
+        "resid_max_us": 68.857939865552,
+        "dur_mismatch_max_us": 68.00000000239947
+      },
+      "n_low_snr": 0,
+      "marker_edges_before_dut_hdr": 0,
+      "vbus_samples_before_dut_hdr": 458,
+      "vbus_first_samples_dropped": 18,
+      "t_dut_hdr_s": 13.622838999999999
+    },
+    {
+      "log": "gas3_s3.log",
+      "session": 2,
+      "dataset": "gas",
+      "synthetic": false,
+      "tconv_us": 532.0,
+      "n_samples": 1316613,
+      "gap_gt_1p5tconv": 865,
+      "fast_lt_0p5tconv": 0,
+      "logger_T_last": [
+        1315782,
+        846,
+        0,
+        0
+      ],
+      "V_bus_mean": 4.892087714798667,
+      "V_bus_range": [
+        4.888,
+        4.896
+      ],
+      "P_idle_W": [
+        0.18883283990477404,
+        0.19124058090035426,
+        0.19220367729858634,
+        0.19283798463505994,
+        0.19316677369681842,
+        0.19316677369681842,
+        0.19316677369681842,
+        0.19316677369681842,
+        0.19316677369681842,
+        0.19316677369681842,
+        0.19316677369681842,
+        0.19317120215945463,
+        0.19316677369681842,
+        0.19316677369681842,
+        0.19316677369681842,
+        0.19316677369681842,
+        0.19316677369681842
+      ],
+      "P_idle_drift_rel": 0.02251089282319227,
+      "P_sleep_W": 0.024865678105760326,
+      "clock": {
+        "slope": 0.9999673072058869,
+        "offset_s": 4.9330064999752645,
+        "resid_max_us": 60.96091235718859,
+        "dur_mismatch_max_us": 65.00000000642103
+      },
+      "n_low_snr": 0,
+      "marker_edges_before_dut_hdr": 0,
+      "vbus_samples_before_dut_hdr": 459,
+      "vbus_first_samples_dropped": 18,
+      "t_dut_hdr_s": 10.291682
+    }
+  ],
+  "n_sessions": 3,
+  "excluded_warmup_rows": 36,
+  "strategies": {
+    "head_only": {
+      "n": 150,
+      "E_u_net_mJ_mean": 10.68390003992558,
+      "E_u_net_mJ_sd": 0.09509021697696071,
+      "E_u_cv": 0.00890032821550276,
+      "E_u_ci": [
+        10.590120434413445,
+        10.743273998784538
+      ],
+      "E_u_gross_mJ_mean": 25.567400179411607,
+      "E_u_net_sleep_mJ_mean": 23.642706707655368,
+      "E_u_session_means": [
+        10.685468376713386,
+        10.68007453999909,
+        10.686157203064262
+      ],
+      "E_u_between_session_cv": 0.0003117620319051899,
+      "anova_seed_F": 979.112198969454,
+      "anova_seed_p": 8.327726664239553e-104,
+      "seed_mean_max_rel_dev": 0.01702570859311205,
+      "seed_effect_flag": false,
+      "u_quant_mJ_median": 0.0006609194093758105,
+      "n_low_snr": 0,
+      "stop1_cv_gt_20pct": false
+    },
+    "replay": {
+      "n": 150,
+      "E_u_net_mJ_mean": 21.14305115692116,
+      "E_u_net_mJ_sd": 0.2343368345806915,
+      "E_u_cv": 0.011083397227839631,
+      "E_u_ci": [
+        20.914932626551668,
+        21.27866333009243
+      ],
+      "E_u_gross_mJ_mean": 50.82668826376169,
+      "E_u_net_sleep_mJ_mean": 46.98417143427211,
+      "E_u_session_means": [
+        21.137833339668997,
+        21.13839512036163,
+        21.152925010732858
+      ],
+      "E_u_between_session_cv": 0.0004046540105312326,
+      "anova_seed_F": 539.463053039948,
+      "anova_seed_p": 5.933761662825966e-86,
+      "seed_mean_max_rel_dev": 0.02118835275484191,
+      "seed_effect_flag": false,
+      "u_quant_mJ_median": 0.0013207375415468015,
+      "n_low_snr": 0,
+      "stop1_cv_gt_20pct": false
+    },
+    "tinyol": {
+      "n": 150,
+      "E_u_net_mJ_mean": 0.7139064781928146,
+      "E_u_net_mJ_sd": 0.0030149276887593162,
+      "E_u_cv": 0.004223140958730778,
+      "E_u_ci": [
+        0.7116870382422492,
+        0.7154973663301691
+      ],
+      "E_u_gross_mJ_mean": 1.7226504045680926,
+      "E_u_net_sleep_mJ_mean": 1.5921022654020924,
+      "E_u_session_means": [
+        0.7141201989218778,
+        0.7135628718078901,
+        0.714036363848676
+      ],
+      "E_u_between_session_cv": 0.0004209370937474598,
+      "anova_seed_F": 44.386539182391225,
+      "anova_seed_p": 2.742049168211569e-24,
+      "seed_mean_max_rel_dev": 0.0059608124263478,
+      "seed_effect_flag": false,
+      "u_quant_mJ_median": 5.1866758062224864e-05,
+      "n_low_snr": 0,
+      "stop1_cv_gt_20pct": false
+    }
+  },
+  "acc_check": {
+    "expected": "../../host_analysis/results/pilot3_dryrun_expected_acc_gas.csv",
+    "n": 450,
+    "max_abs_diff_pts": 0.0,
+    "flag": false
+  },
+  "E_infer_unit_net_mJ": {
+    "mean": 0.2801104409047474,
+    "sd": 0.0004970936096449322,
+    "ci": [
+      0.27993993522802113,
+      0.2803055570488397
+    ],
+    "gross_mean": 0.6054869148568764
+  },
+  "E_detect_unit_net_mJ": {
+    "mean": 5.23144389728396e-05,
+    "sd": 1.790454761904255e-07,
+    "ci": [
+      5.2221535739663204e-05,
+      5.2395714053847086e-05
+    ],
+    "gross_mean": 0.00013492248408057797
+  },
+  "E_adwin_unit_net_mJ": {
+    "mean": 0.0017420597513661416,
+    "sd": 0.000356052770240578,
+    "ci": [
+      0.0013961432893760813,
+      0.001981763801767476
+    ],
+    "gross_mean": 0.004629406868167838
+  },
+  "adwin_mean_window_len": 232.5766,
+  "adwin_check_fit": {
+    "a_mJ": 0.03409592577058003,
+    "b_mJ_per_sample": 0.00012226671758990834,
+    "per_n": {
+      "128": 0.030415579227270416,
+      "512": 0.12831655232575226,
+      "1116": 0.15825600184659636
+    },
+    "note": "E_check(n) = a + b\u00b7n; per-sample detector energy at window length L \u2248 E_check(L)/32"
+  },
+  "host_failed_seeds": [
+    1
+  ],
+  "eta": {
+    "head_only": {
+      "E_u_net_mJ": 10.68390003992558,
+      "dacc_device_pts": 11.498208000000002,
+      "dacc_device_ci": [
+        9.123621616666668,
+        13.808274233333337
+      ],
+      "eta_original_defined": true,
+      "eta_original": 0.9291795764979707,
+      "eta_original_ci": [
+        0.7705222724134108,
+        1.1761769465786744
+      ],
+      "dacc_host_pts": 9.659952,
+      "dacc_host_ci": [
+        7.5931551,
+        11.934145550000002
+      ],
+      "dacc_host_n_seeds": 20,
+      "eta_combined_defined": true,
+      "eta_combined": 1.1059992886015977,
+      "eta_combined_ci": [
+        0.8956951666487033,
+        1.4086841248459503
+      ]
+    },
+    "replay": {
+      "E_u_net_mJ": 21.14305115692116,
+      "dacc_device_pts": 10.770598,
+      "dacc_device_ci": [
+        7.865495316666667,
+        13.370987383333333
+      ],
+      "eta_original_defined": true,
+      "eta_original": 1.9630341005133756,
+      "eta_original_ci": [
+        1.572072094364946,
+        2.740808532465762
+      ],
+      "dacc_host_pts": 9.287190500000001,
+      "dacc_host_ci": [
+        7.2279822875,
+        11.481266774999996
+      ],
+      "dacc_host_n_seeds": 20,
+      "eta_combined_defined": true,
+      "eta_combined": 2.2765820467364333,
+      "eta_combined_ci": [
+        1.8416414590288863,
+        2.9257118154442003
+      ]
+    },
+    "tinyol": {
+      "E_u_net_mJ": 0.7139064781928146,
+      "dacc_device_pts": 2.763424000000001,
+      "dacc_device_ci": [
+        0.6486608166666665,
+        5.027530900000002
+      ],
+      "eta_original_defined": true,
+      "eta_original": 0.258341274517705,
+      "eta_original_ci": [
+        0.1432605642752776,
+        1.0625788130947653
+      ],
+      "dacc_host_pts": -4.893373500000001,
+      "dacc_host_ci": [
+        -7.8917595875,
+        -1.951093000000002
+      ],
+      "dacc_host_n_seeds": 20,
+      "eta_combined_defined": false,
+      "eta_combined": null,
+      "eta_combined_ci": null
+    }
+  },
+  "eta_sensitivity": {
+    "without_seed1": {
+      "head_only": {
+        "E_u_net_mJ": 10.729375282105007,
+        "dacc_device_pts": 10.65859,
+        "dacc_device_ci": [
+          8.244417624999999,
+          13.087677208333336
+        ],
+        "eta_original_defined": true,
+        "eta_original": 1.0066411487921956,
+        "eta_original_ci": [
+          0.8198434544148624,
+          1.2981024072265936
+        ],
+        "dacc_host_pts": 9.445393157894737,
+        "dacc_host_ci": [
+          7.269844776315789,
+          11.820425605263159
+        ],
+        "dacc_host_n_seeds": 19,
+        "eta_combined_defined": true,
+        "eta_combined": 1.1359373932610821,
+        "eta_combined_ci": [
+          0.9085921142128199,
+          1.4745631900571687
+        ]
+      },
+      "replay": {
+        "E_u_net_mJ": 21.255047763477787,
+        "dacc_device_pts": 9.856615000000001,
+        "dacc_device_ci": [
+          7.053437500000001,
+          12.665007500000005
+        ],
+        "eta_original_defined": true,
+        "eta_original": 2.156424671500082,
+        "eta_original_ci": [
+          1.680692566300518,
+          3.0153784507256653
+        ],
+        "dacc_host_pts": 9.08178052631579,
+        "dacc_host_ci": [
+          7.026010684210525,
+          11.294685855263156
+        ],
+        "dacc_host_n_seeds": 19,
+        "eta_combined_defined": true,
+        "eta_combined": 2.340405353541431,
+        "eta_combined_ci": [
+          1.8819875293488575,
+          3.0245865002401966
+        ]
+      },
+      "tinyol": {
+        "E_u_net_mJ": 0.7149703438444301,
+        "dacc_device_pts": 3.431880000000002,
+        "dacc_device_ci": [
+          1.1640774583333329,
+          5.666034791666671
+        ],
+        "eta_original_defined": true,
+        "eta_original": 0.20833197659720903,
+        "eta_original_ci": [
+          0.12585080934891343,
+          0.6229356308344212
+        ],
+        "dacc_host_pts": -5.153277368421054,
+        "dacc_host_ci": [
+          -8.453212855263157,
+          -2.076003881578948
+        ],
+        "dacc_host_n_seeds": 19,
+        "eta_combined_defined": false,
+        "eta_combined": null,
+        "eta_combined_ci": null
+      }
+    },
+    "without_failed": {
+      "head_only": {
+        "E_u_net_mJ": 10.729375282105007,
+        "dacc_device_pts": 10.65859,
+        "dacc_device_ci": [
+          8.221306604166667,
+          13.083201020833334
+        ],
+        "eta_original_defined": true,
+        "eta_original": 1.0066411487921956,
+        "eta_original_ci": [
+          0.8205446166109369,
+          1.2987099253633854
+        ],
+        "dacc_host_pts": 9.445393157894737,
+        "dacc_host_ci": [
+          7.2692849736842104,
+          11.804441631578946
+        ],
+        "dacc_host_n_seeds": 19,
+        "eta_combined_defined": true,
+        "eta_combined": 1.1359373932610821,
+        "eta_combined_ci": [
+          0.9085013950192106,
+          1.4758518267554945
+        ]
+      },
+      "replay": {
+        "E_u_net_mJ": 21.255047763477787,
+        "dacc_device_pts": 9.856615000000001,
+        "dacc_device_ci": [
+          7.084015166666668,
+          12.65306272916667
+        ],
+        "eta_original_defined": true,
+        "eta_original": 2.156424671500082,
+        "eta_original_ci": [
+          1.6771783151316844,
+          3.013018228445565
+        ],
+        "dacc_host_pts": 9.08178052631579,
+        "dacc_host_ci": [
+          7.011814565789472,
+          11.347438552631578
+        ],
+        "dacc_host_n_seeds": 19,
+        "eta_combined_defined": true,
+        "eta_combined": 2.340405353541431,
+        "eta_combined_ci": [
+          1.8732432836813757,
+          3.0314881882926477
+        ]
+      },
+      "tinyol": {
+        "E_u_net_mJ": 0.7149703438444301,
+        "dacc_device_pts": 3.431880000000002,
+        "dacc_device_ci": [
+          1.1655647291666664,
+          5.601066458333335
+        ],
+        "eta_original_defined": true,
+        "eta_original": 0.20833197659720903,
+        "eta_original_ci": [
+          0.12521192161686082,
+          0.6153247314135512
+        ],
+        "dacc_host_pts": -5.153277368421054,
+        "dacc_host_ci": [
+          -8.412709065789473,
+          -2.200524855263157
+        ],
+        "dacc_host_n_seeds": 19,
+        "eta_combined_defined": false,
+        "eta_combined": null,
+        "eta_combined_ci": null
+      }
+    }
+  },
+  "kappa": {
+    "ph/head_only": {
+      "kappa_nd0": 4.896567618317403e-06,
+      "kappa_nd1": 0.02622289185566657,
+      "kappa_star_g0": 0.0026593128659814,
+      "kappa_star_g1": 0.0012335556439032,
+      "triggered_wins_nd0": {
+        "g0": true,
+        "g1": true
+      },
+      "triggered_wins_nd1": {
+        "g0": false,
+        "g1": false
+      }
+    },
+    "ph/replay": {
+      "kappa_nd0": 2.4743088679381316e-06,
+      "kappa_nd1": 0.013250819537085082,
+      "kappa_star_g0": 0.0018666485725961,
+      "kappa_star_g1": 0.0004938920810276,
+      "triggered_wins_nd0": {
+        "g0": true,
+        "g1": true
+      },
+      "triggered_wins_nd1": {
+        "g0": false,
+        "g1": false
+      }
+    },
+    "ph/tinyol": {
+      "kappa_nd0": 7.327912068436269e-05,
+      "kappa_nd1": 0.3924362138482414,
+      "kappa_star_g0": 0.0023048153902687,
+      "kappa_star_g1": 0.0014012767592629,
+      "triggered_wins_nd0": {
+        "g0": true,
+        "g1": true
+      },
+      "triggered_wins_nd1": {
+        "g0": false,
+        "g1": false
+      }
+    },
+    "adwin/head_only": {
+      "kappa_nd0": 0.00016305466588568683,
+      "kappa_nd1": 0.02638104995393394,
+      "kappa_star_g0": 0.0007299224591834,
+      "kappa_star_g1": 0.0001943660202417,
+      "triggered_wins_nd0": {
+        "g0": true,
+        "g1": true
+      },
+      "triggered_wins_nd1": {
+        "g0": false,
+        "g1": false
+      }
+    },
+    "adwin/replay": {
+      "kappa_nd0": 8.239396189494059e-05,
+      "kappa_nd1": 0.013330739190112085,
+      "kappa_star_g0": 0.0007355427154935,
+      "kappa_star_g1": 0.000237765811782,
+      "triggered_wins_nd0": {
+        "g0": true,
+        "g1": true
+      },
+      "triggered_wins_nd1": {
+        "g0": false,
+        "g1": false
+      }
+    },
+    "adwin/tinyol": {
+      "kappa_nd0": 0.0024401792175580165,
+      "kappa_nd1": 0.394803113945115,
+      "kappa_star_g0": 0.0012519691563921,
+      "kappa_star_g1": 0.0010597181694533,
+      "triggered_wins_nd0": {
+        "g0": false,
+        "g1": false
+      },
+      "triggered_wins_nd1": {
+        "g0": false,
+        "g1": false
+      }
+    }
+  },
+  "H4_i": {
+    "statement": "E_u(TinyOL) < E_u(head-only)",
+    "diff_tinyol_minus_head_mJ_ci": [
+      -10.028024639244334,
+      -9.878147291730794
+    ],
+    "ratio_tinyol_over_head_ci": [
+      0.06658271537536317,
+      0.06720311762943967
+    ],
+    "supported": true,
+    "status": "REPLICATION in supplementary 3-strategy sessions \u2014 NOT a re-test of H4 (registration \u00a77)"
+  },
+  "stop_rule_1_energy_cv": false,
+  "stop_rule_2": {
+    "triggered": true,
+    "blocks_continuation": false,
+    "metric": "eta_combined",
+    "status": "REGISTERED H4(ii) test on Gas: \u03b7_TinyOL undefined/overlapping \u21d2 H4(ii) NOT TESTABLE / stop rule 2 TRIGGERED (known from host before measurement). Pilot continues for energy outputs only (decision A, registration \u00a77)."
+  },
+  "STOP": false,
+  "three_strategy_note": "SUPPLEMENTARY 3-strategy measurement (registration \u00a77); H4 was tested on the 2-strategy pilot and is NOT re-tested here; stop rule 2 = head_only vs tinyol",
+  "replay_vs": {
+    "head_only": {
+      "ratio_replay_over_other": 1.9789637752047364,
+      "ratio_ci": [
+        1.9740162188596797,
+        1.983725479595244
+      ],
+      "diff_replay_minus_other_mJ_ci": [
+        10.320217428530887,
+        10.549011970904964
+      ]
+    },
+    "tinyol": {
+      "ratio_replay_over_other": 29.615995655961484,
+      "ratio_ci": [
+        29.38050354121973,
+        29.771128129437624
+      ],
+      "diff_replay_minus_other_mJ_ci": [
+        20.201917950683054,
+        20.563849472186796
+      ]
+    }
+  },
+  "rshunt": 0.101589,
+  "ioffset": 0.0001119162
+}

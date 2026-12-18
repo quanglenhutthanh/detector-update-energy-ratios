@@ -1,0 +1,8 @@
+op counts per UPDATE:
+  head-only: MAC-like 1744000, expf 25600, rng 2540, reset 330
+  TinyOL   : MAC-like 166400, expf 1280, rng 127, reset 330
+  feature extraction of the window: MAC-like 794624
+  weighted (expf=10 MAC, rng=10 MAC): r_i = 0.0893, r_ii = 0.3459
+  weighted (expf=40 MAC, rng=10 MAC): r_i = 0.0785, r_ii = 0.2825
+host time per UPDATE: head-only 221.8 us, TinyOL 14.9 us -> r_i(host) = 0.0672
+with features:        head-only 238.7 us, TinyOL 35.7 us -> r_ii(host) = 0.1494

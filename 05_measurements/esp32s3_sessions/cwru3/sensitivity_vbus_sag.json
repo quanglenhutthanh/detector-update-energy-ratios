@@ -1,0 +1,144 @@
+{
+  "R_src_ohm": 1.811975035774121,
+  "V0": 4.956740458318656,
+  "cal_points_A_V": [
+    [
+      4.002943505187222e-05,
+      4.9563137254901966
+    ],
+    [
+      0.02227014553765374,
+      4.917098039215686
+    ],
+    [
+      0.04436752337396163,
+      4.87599128540305
+    ]
+  ],
+  "cal_fit_resid_max_V": 0.0007105286543147571,
+  "sessions": [
+    {
+      "session": 0,
+      "replicate_max_rel_err": 0.0,
+      "I_idle_mA": [
+        38.7,
+        38.99,
+        38.99
+      ],
+      "n_windows": 17
+    },
+    {
+      "session": 1,
+      "replicate_max_rel_err": 0.0,
+      "I_idle_mA": [
+        38.7,
+        38.99,
+        38.99
+      ],
+      "n_windows": 17
+    },
+    {
+      "session": 2,
+      "replicate_max_rel_err": 0.0,
+      "I_idle_mA": [
+        38.7,
+        38.99,
+        38.99
+      ],
+      "n_windows": 17
+    }
+  ],
+  "rows": 1926,
+  "q": {
+    "E_u_head_only": {
+      "net_primary_mJ": 17.295623286434832,
+      "net_corrected_mJ": 16.86156543217061,
+      "net_change_pct": -2.509639849780132,
+      "gross_primary_mJ": 41.084604117610446,
+      "gross_corrected_mJ": 40.650546263346214,
+      "gross_change_pct": -1.056497594626149
+    },
+    "E_u_tinyol": {
+      "net_primary_mJ": 1.16740805577732,
+      "net_corrected_mJ": 1.1382405819633776,
+      "net_change_pct": -2.498481458098323,
+      "gross_primary_mJ": 2.787436249891965,
+      "gross_corrected_mJ": 2.7582687760780225,
+      "gross_change_pct": -1.0463907045433984
+    },
+    "E_i": {
+      "net_primary_mJ": 0.0556841794264232,
+      "net_corrected_mJ": 0.054239438684253384,
+      "net_change_pct": -2.5945264113639066,
+      "gross_primary_mJ": 0.1265009789896383,
+      "gross_corrected_mJ": 0.12505623824746848,
+      "gross_change_pct": -1.1420787046147352
+    },
+    "E_d_ph": {
+      "net_primary_mJ": 5.1814373312452195e-05,
+      "net_corrected_mJ": 5.0583000482910756e-05,
+      "net_change_pct": -2.3765081980553715,
+      "gross_primary_mJ": 0.0001333439613889087,
+      "gross_corrected_mJ": 0.00013211258855936727,
+      "gross_change_pct": -0.9234560130923608
+    },
+    "E_d_adwin": {
+      "net_primary_mJ": 0.0015100049564503043,
+      "net_corrected_mJ": 0.001474828862622368,
+      "net_change_pct": -2.329534991105442,
+      "gross_primary_mJ": 0.004012167526507975,
+      "gross_corrected_mJ": 0.0039769914326800385,
+      "gross_change_pct": -0.8767354203315647
+    },
+    "E_u_replay": {
+      "net_primary_mJ": 34.325616868217246,
+      "net_corrected_mJ": 33.46745676967752,
+      "net_change_pct": -2.500057324051519,
+      "gross_primary_mJ": 81.87081646870605,
+      "gross_corrected_mJ": 81.01265637016633,
+      "gross_change_pct": -1.0481880303071733
+    }
+  },
+  "ratio_tinyol_over_head_primary": 0.06749731053016936,
+  "kappa_nd0_primary": {
+    "ph/head_only": 2.9958083877260925e-06,
+    "ph/tinyol": 4.438411492539473e-05,
+    "adwin/head_only": 8.73056108729322e-05,
+    "adwin/tinyol": 0.0012934679943122935,
+    "ph/replay": 1.50949576554961e-06,
+    "adwin/replay": 4.399061383943975e-05
+  },
+  "ratio_replay_over_head_primary": 1.984641796351985,
+  "ratio_tinyol_over_head_corrected": 0.06750503602658976,
+  "kappa_nd0_corrected": {
+    "ph/head_only": 2.9998994272739444e-06,
+    "ph/tinyol": 4.443963893437973e-05,
+    "adwin/head_only": 8.746690030384156e-05,
+    "adwin/tinyol": 0.0012957092604082006,
+    "ph/replay": 1.5114085552129679e-06,
+    "adwin/replay": 4.40675511369781e-05
+  },
+  "ratio_replay_over_head_corrected": 1.9848368708295674,
+  "block_means": {
+    "infer": {
+      "V_idle_interp": 4.880922508972089,
+      "V_corrected": 4.825186126437372,
+      "I_mA": 69.90001118435103
+    },
+    "detect": {
+      "V_idle_interp": 4.880904516565388,
+      "V_corrected": 4.835852075910827,
+      "I_mA": 64.0043414832992
+    },
+    "adwin": {
+      "V_idle_interp": 4.88089384145454,
+      "V_corrected": 4.838109801632933,
+      "I_mA": 62.75281714213944
+    },
+    "update": {
+      "V_idle_interp": 4.880878266219379,
+      "V_corrected": 4.829605843978346,
+      "I_mA": 67.437962600137
+    }
+  }
+}

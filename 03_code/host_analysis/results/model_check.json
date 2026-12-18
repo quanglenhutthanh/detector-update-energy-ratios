@@ -1,0 +1,78 @@
+{
+ "tolerance": 0.15,
+ "B": 10000,
+ "verdict": {
+  "gamma1/cwru": {
+   "cells": 6,
+   "evaluable": 6,
+   "passed": 3,
+   "dataset_pass": false,
+   "status_counts": {
+    "ok": 6
+   }
+  },
+  "gamma1/gas": {
+   "cells": 6,
+   "evaluable": 6,
+   "passed": 1,
+   "dataset_pass": false,
+   "status_counts": {
+    "ok": 6
+   }
+  },
+  "nd1/cwru": {
+   "cells": 6,
+   "evaluable": 6,
+   "passed": 2,
+   "dataset_pass": false,
+   "status_counts": {
+    "ok": 6
+   }
+  },
+  "nd1/gas": {
+   "cells": 6,
+   "evaluable": 6,
+   "passed": 0,
+   "dataset_pass": false,
+   "status_counts": {
+    "ok": 6
+   }
+  },
+  "pilot_energy/cwru": {
+   "cells": 4,
+   "evaluable": 4,
+   "passed": 1,
+   "dataset_pass": false,
+   "status_counts": {
+    "ok": 4
+   }
+  },
+  "pilot_energy/gas": {
+   "cells": 4,
+   "evaluable": 4,
+   "passed": 0,
+   "dataset_pass": false,
+   "status_counts": {
+    "ok": 4
+   }
+  },
+  "primary/cwru": {
+   "cells": 6,
+   "evaluable": 6,
+   "passed": 3,
+   "dataset_pass": false,
+   "status_counts": {
+    "ok": 6
+   }
+  },
+  "primary/gas": {
+   "cells": 6,
+   "evaluable": 6,
+   "passed": 0,
+   "dataset_pass": false,
+   "status_counts": {
+    "ok": 6
+   }
+  }
+ }
+}

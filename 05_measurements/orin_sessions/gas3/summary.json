@@ -1,0 +1,728 @@
+{
+  "dataset": "gas",
+  "synthetic": false,
+  "sessions": [
+    {
+      "log": "gas3_orin_s1",
+      "session": 0,
+      "dataset": "gas",
+      "synthetic": false,
+      "primary_channel": 0,
+      "primary_label": "VDD_IN",
+      "n_reads": 301432,
+      "read_period_median_us": 9999.999999990905,
+      "read_gap_max_us": 29335.00000000322,
+      "current_lsb_mA": 8.0,
+      "V_mean": 4.960394729159479,
+      "V_range": [
+        4.96,
+        4.992
+      ],
+      "P_idle_W": [
+        4.944128,
+        5.023872,
+        4.984,
+        4.984,
+        4.944128,
+        4.984,
+        4.984,
+        4.944128,
+        4.984,
+        4.984,
+        4.984,
+        4.984,
+        4.984,
+        4.984,
+        4.944128,
+        4.984,
+        4.984
+      ],
+      "P_idle_mean_W": [
+        4.944663194630872,
+        5.041789439999999,
+        5.000548266666666,
+        5.003691519999999,
+        4.989228799999999,
+        4.987109973333332,
+        5.001411413333332,
+        4.983758079999999,
+        4.99889408,
+        5.008813653333333,
+        5.005320106666666,
+        5.003857493333332,
+        4.991112106666666,
+        4.997627306666667,
+        4.975436373333332,
+        5.006481919999999,
+        4.980364799999999
+      ],
+      "P_idle_drift_rel": 0.016022620169651235,
+      "P_sleep_W": 4.924192,
+      "updates_per_block_min": 26,
+      "updates_per_block_median": 37.0,
+      "dur_mismatch_max_us": 2.000000222324161,
+      "n_low_snr": 0,
+      "n_blocks": 642,
+      "line_kinds": {
+        "HDRO": 1,
+        "CH": 4,
+        "HDR": 1,
+        "HDR3": 1,
+        "ORDER": 150,
+        "SYNC": 1,
+        "SLEEP_BEGIN": 2,
+        "EV": 661,
+        "IDLE_BEGIN": 17,
+        "END": 1,
+        "CLOSED": 1
+      }
+    },
+    {
+      "log": "gas3_orin_s2",
+      "session": 1,
+      "dataset": "gas",
+      "synthetic": false,
+      "primary_channel": 0,
+      "primary_label": "VDD_IN",
+      "n_reads": 301459,
+      "read_period_median_us": 9999.999999990905,
+      "read_gap_max_us": 29495.999999994638,
+      "current_lsb_mA": 8.0,
+      "V_mean": 4.96039830292013,
+      "V_range": [
+        4.96,
+        4.992
+      ],
+      "P_idle_W": [
+        4.944128,
+        5.023872,
+        4.944128,
+        4.944128,
+        4.984,
+        4.984,
+        4.984,
+        4.984,
+        4.984,
+        4.984,
+        4.984,
+        4.984,
+        4.984,
+        4.984,
+        4.984,
+        4.984,
+        4.944128
+      ],
+      "P_idle_mean_W": [
+        4.945988693333332,
+        5.029542399999999,
+        4.992410026666666,
+        4.980167253333333,
+        4.9929139199999995,
+        4.997561599999999,
+        5.000100266666665,
+        5.003031466666665,
+        5.011047253333332,
+        5.013182719999998,
+        4.993321386666665,
+        4.992158293333333,
+        5.001407999999999,
+        4.990286933333332,
+        4.996205226666666,
+        5.004557653333333,
+        4.971953493333333
+      ],
+      "P_idle_drift_rel": 0.016022620169651235,
+      "P_sleep_W": 4.924192,
+      "updates_per_block_min": 25,
+      "updates_per_block_median": 37.0,
+      "dur_mismatch_max_us": 2.0000006770715117,
+      "n_low_snr": 0,
+      "n_blocks": 642,
+      "line_kinds": {
+        "HDRO": 1,
+        "CH": 4,
+        "HDR": 1,
+        "HDR3": 1,
+        "ORDER": 150,
+        "SYNC": 1,
+        "SLEEP_BEGIN": 2,
+        "EV": 661,
+        "IDLE_BEGIN": 17,
+        "END": 1,
+        "CLOSED": 1
+      }
+    },
+    {
+      "log": "gas3_orin_s3",
+      "session": 2,
+      "dataset": "gas",
+      "synthetic": false,
+      "primary_channel": 0,
+      "primary_label": "VDD_IN",
+      "n_reads": 301376,
+      "read_period_median_us": 9999.999999990905,
+      "read_gap_max_us": 24895.999999898777,
+      "current_lsb_mA": 8.0,
+      "V_mean": 4.96036297515396,
+      "V_range": [
+        4.96,
+        4.992
+      ],
+      "P_idle_W": [
+        4.944128,
+        5.023872,
+        5.023872,
+        4.984,
+        4.984,
+        4.984,
+        5.063744,
+        4.984,
+        4.984,
+        4.984,
+        4.984,
+        4.984,
+        4.984,
+        4.984,
+        4.984,
+        4.984,
+        4.984
+      ],
+      "P_idle_mean_W": [
+        4.9662950399999986,
+        5.042044159999999,
+        5.015561813333332,
+        5.014629973333332,
+        5.009586773333333,
+        4.996778666666666,
+        5.07808384,
+        4.999205119999999,
+        5.002013439999999,
+        5.012122453333332,
+        4.992618666666666,
+        4.997568426666665,
+        5.000235946666666,
+        5.015241386666665,
+        4.993279573333333,
+        5.002771626666666,
+        4.983377919999999
+      ],
+      "P_idle_drift_rel": 0.023966165413533778,
+      "P_sleep_W": 4.944128,
+      "updates_per_block_min": 25,
+      "updates_per_block_median": 38.0,
+      "dur_mismatch_max_us": 2.000000222324161,
+      "n_low_snr": 0,
+      "n_blocks": 642,
+      "line_kinds": {
+        "HDRO": 1,
+        "CH": 4,
+        "HDR": 1,
+        "HDR3": 1,
+        "ORDER": 150,
+        "SYNC": 1,
+        "SLEEP_BEGIN": 2,
+        "EV": 661,
+        "IDLE_BEGIN": 17,
+        "END": 1,
+        "CLOSED": 1
+      }
+    }
+  ],
+  "n_sessions": 3,
+  "excluded_warmup_rows": 36,
+  "strategies": {
+    "head_only": {
+      "n": 150,
+      "E_u_net_mJ_mean": 1.1529028504393626,
+      "E_u_net_mJ_sd": 0.027495772147365382,
+      "E_u_cv": 0.023849166594468,
+      "E_u_ci": [
+        1.1388466430295612,
+        1.1638838180530888
+      ],
+      "E_u_gross_mJ_mean": 7.714866177394903,
+      "E_u_net_sleep_mJ_mean": 1.2208625431723041,
+      "E_u_session_means": [
+        1.1592972012767746,
+        1.1620759431059262,
+        1.1373354069353874
+      ],
+      "E_u_between_session_cv": 0.011755720329196298,
+      "anova_seed_F": 12.251829428081322,
+      "anova_seed_p": 1.3129163693706718e-08,
+      "seed_mean_max_rel_dev": 0.022397265392061147,
+      "seed_effect_flag": false,
+      "u_quant_mJ_median": 0.002497597105687086,
+      "n_low_snr": 0,
+      "E_u_net_idlemean_mJ_mean": 1.1278273394735905
+    },
+    "replay": {
+      "n": 150,
+      "E_u_net_mJ_mean": 2.2331297001688784,
+      "E_u_net_mJ_sd": 0.07224306013871162,
+      "E_u_cv": 0.0323505885633281,
+      "E_u_ci": [
+        2.1933071347269455,
+        2.2630824578280113
+      ],
+      "E_u_gross_mJ_mean": 14.831846161723472,
+      "E_u_net_sleep_mJ_mean": 2.3677461072658095,
+      "E_u_session_means": [
+        2.2421230006940225,
+        2.2582443091680515,
+        2.1990217906445606
+      ],
+      "E_u_between_session_cv": 0.013710980380315367,
+      "anova_seed_F": 15.402833548086292,
+      "anova_seed_p": 1.6031964380567102e-10,
+      "seed_mean_max_rel_dev": 0.03316137220744349,
+      "seed_effect_flag": false,
+      "u_quant_mJ_median": 0.005068969421430647,
+      "n_low_snr": 0,
+      "E_u_net_idlemean_mJ_mean": 2.1889683022422886
+    },
+    "tinyol": {
+      "n": 150,
+      "E_u_net_mJ_mean": 0.0796449110867473,
+      "E_u_net_mJ_sd": 0.0018933951833823076,
+      "E_u_cv": 0.023772958718229563,
+      "E_u_ci": [
+        0.07895412462816492,
+        0.08026295951197485
+      ],
+      "E_u_gross_mJ_mean": 0.5407755532790859,
+      "E_u_net_sleep_mJ_mean": 0.08476221284297286,
+      "E_u_session_means": [
+        0.0801347233814629,
+        0.08014012848307805,
+        0.07865988139570092
+      ],
+      "E_u_between_session_cv": 0.010710854029516841,
+      "anova_seed_F": 5.626632976228609,
+      "anova_seed_p": 0.00030756255881997743,
+      "seed_mean_max_rel_dev": 0.012428313912841243,
+      "seed_effect_flag": false,
+      "u_quant_mJ_median": 0.00018334251370540723,
+      "n_low_snr": 0,
+      "E_u_net_idlemean_mJ_mean": 0.07790740186287086
+    }
+  },
+  "acc_check": {
+    "expected": "../../host_analysis/results/pilot3_dryrun_expected_acc_gas.csv",
+    "n": 450,
+    "max_abs_diff_pts": 0.0,
+    "flag": false
+  },
+  "E_infer_unit_net_mJ": {
+    "mean": 0.00900833467519755,
+    "sd": 0.00035236782227181533,
+    "ci": [
+      0.00893606867211182,
+      0.00906677504631746
+    ],
+    "gross_mean": 0.05842299791768079
+  },
+  "E_detect_unit_net_mJ": {
+    "mean": 4.5458587460702385e-06,
+    "sd": 1.7812772454224913e-07,
+    "ci": [
+      4.523208663127672e-06,
+      4.571146941295857e-06
+    ],
+    "gross_mean": 4.732386620498005e-05
+  },
+  "E_adwin_unit_net_mJ": {
+    "mean": 4.0035501444200696e-05,
+    "sd": 7.477706190617778e-06,
+    "ci": [
+      3.282865917595627e-05,
+      4.493822586346955e-05
+    ],
+    "gross_mean": 0.0003703523927013468
+  },
+  "adwin_mean_window_len": 232.5766,
+  "adwin_check_fit": {
+    "a_mJ": 0.0007034136513021125,
+    "b_mJ_per_sample": 2.4839876737884512e-06,
+    "per_n": {
+      "128": 0.0006221564000180671,
+      "512": 0.002628223918835806,
+      "1116": 0.0032217429902249833
+    },
+    "note": "E_check(n) = a + b\u00b7n; per-sample detector energy at window length L \u2248 E_check(L)/32"
+  },
+  "host_failed_seeds": [
+    1
+  ],
+  "eta": {
+    "head_only": {
+      "E_u_net_mJ": 1.1529028504393626,
+      "dacc_device_pts": 11.498208000000002,
+      "dacc_device_ci": [
+        9.123621616666668,
+        13.808274233333337
+      ],
+      "eta_original_defined": true,
+      "eta_original": 0.10026804615461492,
+      "eta_original_ci": [
+        0.0832113632900519,
+        0.12692714490601437
+      ],
+      "dacc_host_pts": 9.659952,
+      "dacc_host_ci": [
+        7.5931551,
+        11.934145550000002
+      ],
+      "dacc_host_n_seeds": 20,
+      "eta_combined_defined": true,
+      "eta_combined": 0.11934871420058428,
+      "eta_combined_ci": [
+        0.09660196478628191,
+        0.15208389544004056
+      ]
+    },
+    "replay": {
+      "E_u_net_mJ": 2.2331297001688784,
+      "dacc_device_pts": 10.770598,
+      "dacc_device_ci": [
+        7.865495316666667,
+        13.370987383333333
+      ],
+      "eta_original_defined": true,
+      "eta_original": 0.20733572083638052,
+      "eta_original_ci": [
+        0.16526532302784128,
+        0.290543151610074
+      ],
+      "dacc_host_pts": 9.287190500000001,
+      "dacc_host_ci": [
+        7.2279822875,
+        11.481266774999996
+      ],
+      "dacc_host_n_seeds": 20,
+      "eta_combined_defined": true,
+      "eta_combined": 0.2404526643626916,
+      "eta_combined_ci": [
+        0.1947070436282817,
+        0.3092866168635351
+      ]
+    },
+    "tinyol": {
+      "E_u_net_mJ": 0.0796449110867473,
+      "dacc_device_pts": 2.763424000000001,
+      "dacc_device_ci": [
+        0.6486608166666665,
+        5.027530900000002
+      ],
+      "eta_original_defined": true,
+      "eta_original": 0.028821096974893202,
+      "eta_original_ci": [
+        0.01604149328930599,
+        0.1183442815264849
+      ],
+      "dacc_host_pts": -4.893373500000001,
+      "dacc_host_ci": [
+        -7.8917595875,
+        -1.951093000000002
+      ],
+      "dacc_host_n_seeds": 20,
+      "eta_combined_defined": false,
+      "eta_combined": null,
+      "eta_combined_ci": null
+    }
+  },
+  "eta_sensitivity": {
+    "without_seed1": {
+      "head_only": {
+        "E_u_net_mJ": 1.1593583182175016,
+        "dacc_device_pts": 10.65859,
+        "dacc_device_ci": [
+          8.244417624999999,
+          13.087677208333336
+        ],
+        "eta_original_defined": true,
+        "eta_original": 0.10877220328556605,
+        "eta_original_ci": [
+          0.0887983088444745,
+          0.13996730690403497
+        ],
+        "dacc_host_pts": 9.445393157894737,
+        "dacc_host_ci": [
+          7.269844776315789,
+          11.820425605263159
+        ],
+        "dacc_host_n_seeds": 19,
+        "eta_combined_defined": true,
+        "eta_combined": 0.1227432568276394,
+        "eta_combined_ci": [
+          0.09821530432704446,
+          0.15920288624640375
+        ]
+      },
+      "replay": {
+        "E_u_net_mJ": 2.2516431114625775,
+        "dacc_device_pts": 9.856615000000001,
+        "dacc_device_ci": [
+          7.053437500000001,
+          12.665007500000005
+        ],
+        "eta_original_defined": true,
+        "eta_original": 0.22843979514900167,
+        "eta_original_ci": [
+          0.17813148485982175,
+          0.31928311140861204
+        ],
+        "dacc_host_pts": 9.08178052631579,
+        "dacc_host_ci": [
+          7.026010684210525,
+          11.294685855263156
+        ],
+        "dacc_host_n_seeds": 19,
+        "eta_combined_defined": true,
+        "eta_combined": 0.247929698910705,
+        "eta_combined_ci": [
+          0.19926034286618086,
+          0.3205856783037856
+        ]
+      },
+      "tinyol": {
+        "E_u_net_mJ": 0.0798923740758839,
+        "dacc_device_pts": 3.431880000000002,
+        "dacc_device_ci": [
+          1.1640774583333329,
+          5.666034791666671
+        ],
+        "eta_original_defined": true,
+        "eta_original": 0.023279477742777676,
+        "eta_original_ci": [
+          0.014110628689568626,
+          0.0695872343782896
+        ],
+        "dacc_host_pts": -5.153277368421054,
+        "dacc_host_ci": [
+          -8.453212855263157,
+          -2.076003881578948
+        ],
+        "dacc_host_n_seeds": 19,
+        "eta_combined_defined": false,
+        "eta_combined": null,
+        "eta_combined_ci": null
+      }
+    },
+    "without_failed": {
+      "head_only": {
+        "E_u_net_mJ": 1.1593583182175016,
+        "dacc_device_pts": 10.65859,
+        "dacc_device_ci": [
+          8.221306604166667,
+          13.083201020833334
+        ],
+        "eta_original_defined": true,
+        "eta_original": 0.10877220328556605,
+        "eta_original_ci": [
+          0.08883994644657478,
+          0.1398830132952811
+        ],
+        "dacc_host_pts": 9.445393157894737,
+        "dacc_host_ci": [
+          7.2692849736842104,
+          11.804441631578946
+        ],
+        "dacc_host_n_seeds": 19,
+        "eta_combined_defined": true,
+        "eta_combined": 0.1227432568276394,
+        "eta_combined_ci": [
+          0.09817571075450277,
+          0.15943109041050962
+        ]
+      },
+      "replay": {
+        "E_u_net_mJ": 2.2516431114625775,
+        "dacc_device_pts": 9.856615000000001,
+        "dacc_device_ci": [
+          7.084015166666668,
+          12.65306272916667
+        ],
+        "eta_original_defined": true,
+        "eta_original": 0.22843979514900167,
+        "eta_original_ci": [
+          0.17749721415276412,
+          0.31929821735250996
+        ],
+        "dacc_host_pts": 9.08178052631579,
+        "dacc_host_ci": [
+          7.011814565789472,
+          11.347438552631578
+        ],
+        "dacc_host_n_seeds": 19,
+        "eta_combined_defined": true,
+        "eta_combined": 0.247929698910705,
+        "eta_combined_ci": [
+          0.19848446085675012,
+          0.3213758860581984
+        ]
+      },
+      "tinyol": {
+        "E_u_net_mJ": 0.0798923740758839,
+        "dacc_device_pts": 3.431880000000002,
+        "dacc_device_ci": [
+          1.1655647291666664,
+          5.601066458333335
+        ],
+        "eta_original_defined": true,
+        "eta_original": 0.023279477742777676,
+        "eta_original_ci": [
+          0.014041815833818356,
+          0.06865035423277811
+        ],
+        "dacc_host_pts": -5.153277368421054,
+        "dacc_host_ci": [
+          -8.412709065789473,
+          -2.200524855263157
+        ],
+        "dacc_host_n_seeds": 19,
+        "eta_combined_defined": false,
+        "eta_combined": null,
+        "eta_combined_ci": null
+      }
+    }
+  },
+  "kappa": {
+    "ph/head_only": {
+      "kappa_nd0": 3.942967739508881e-06,
+      "kappa_nd1": 0.007817554211535587,
+      "kappa_star_g0": 0.0026593128659814,
+      "kappa_star_g1": 0.0012335556439032
+    },
+    "ph/replay": {
+      "kappa_nd0": 2.0356447481426905e-06,
+      "kappa_nd1": 0.004035986146824357,
+      "kappa_star_g0": 0.0018666485725961,
+      "kappa_star_g1": 0.0004938920810276
+    },
+    "ph/tinyol": {
+      "kappa_nd0": 5.707657506352163e-05,
+      "kappa_nd1": 0.11316329456538674,
+      "kappa_star_g0": 0.0023048153902687,
+      "kappa_star_g1": 0.0014012767592629
+    },
+    "adwin/head_only": {
+      "kappa_nd0": 3.472582397462498e-05,
+      "kappa_nd1": 0.007848337067770703,
+      "kappa_star_g0": 0.0007299224591834,
+      "kappa_star_g1": 0.0001943660202417
+    },
+    "adwin/replay": {
+      "kappa_nd0": 1.7927978585916012e-05,
+      "kappa_nd1": 0.004051878480662129,
+      "kappa_star_g0": 0.0007355427154935,
+      "kappa_star_g1": 0.000237765811782
+    },
+    "adwin/tinyol": {
+      "kappa_nd0": 0.0005026749468097843,
+      "kappa_nd1": 0.113608892937133,
+      "kappa_star_g0": 0.0012519691563921,
+      "kappa_star_g1": 0.0010597181694533
+    }
+  },
+  "replay_vs": {
+    "head_only": {
+      "ratio_replay_over_other": 1.936962597774695,
+      "ratio_ci": [
+        1.9158643805694522,
+        1.9567626602152635
+      ],
+      "diff_replay_minus_other_mJ_ci": [
+        1.0505941134123815,
+        1.1056157176000287
+      ]
+    },
+    "tinyol": {
+      "ratio_replay_over_other": 28.03857358490372,
+      "ratio_ci": [
+        27.64583536536407,
+        28.429737131052207
+      ],
+      "diff_replay_minus_other_mJ_ci": [
+        2.1147276835122018,
+        2.1832958514788814
+      ]
+    }
+  },
+  "tinyol_vs_head_only": {
+    "diff_tinyol_minus_head_mJ_ci": [
+      -1.0837747988181543,
+      -1.0596091840662807
+    ],
+    "ratio_tinyol_over_head_ci": [
+      0.06862220836901892,
+      0.06960820608401189
+    ]
+  },
+  "status": "supplementary, second device tier; no stop rule; not a re-test of H1-H4; not pooled with ESP32-S3",
+  "other_rails": {
+    "VDD_CPU_GPU_CV": {
+      "P_idle_mean_mW": 835.968,
+      "E_u_net_mJ": {
+        "head_only": 1.1314421954804756,
+        "replay": 2.1946933046229833,
+        "tinyol": 0.07828116885122931
+      },
+      "E_i_net_mJ": 0.008842105676588803
+    },
+    "VDD_SOC": {
+      "P_idle_mean_mW": 1398.2268235294118,
+      "E_u_net_mJ": {
+        "head_only": -0.007653481945607963,
+        "replay": -0.013495891125459056,
+        "tinyol": -0.0004891132506774755
+      },
+      "E_i_net_mJ": -5.190110428605556e-05
+    }
+  },
+  "esp32": {
+    "source": "../../esp32s3_sessions/gas3/summary.json",
+    "ratios": {
+      "E_u replay / head_only": [
+        1.936962597774695,
+        1.9789637752047364
+      ],
+      "E_u tinyol / head_only": [
+        0.06908206624382551,
+        0.06682077476623297
+      ],
+      "E_u replay / tinyol": [
+        28.03857358490372,
+        29.615995655961484
+      ],
+      "E_i / E_u head_only": [
+        0.007813611243796077,
+        0.026217995288048253
+      ],
+      "\u03ba(n_d=0) ph/head_only": [
+        3.942967739508881e-06,
+        4.896567618317403e-06
+      ],
+      "\u03ba(n_d=0) ph/replay": [
+        2.0356447481426905e-06,
+        2.4743088679381316e-06
+      ],
+      "\u03ba(n_d=0) ph/tinyol": [
+        5.707657506352163e-05,
+        7.327912068436269e-05
+      ],
+      "\u03ba(n_d=0) adwin/head_only": [
+        3.472582397462498e-05,
+        0.00016305466588568683
+      ],
+      "\u03ba(n_d=0) adwin/replay": [
+        1.7927978585916012e-05,
+        8.239396189494059e-05
+      ],
+      "\u03ba(n_d=0) adwin/tinyol": [
+        0.0005026749468097843,
+        0.0024401792175580165
+      ]
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "R_src_ohm": 1.811975035774121,
+  "V0": 4.956740458318656,
+  "cal_points_A_V": [
+    [
+      4.002943505187222e-05,
+      4.9563137254901966
+    ],
+    [
+      0.02227014553765374,
+      4.917098039215686
+    ],
+    [
+      0.04436752337396163,
+      4.87599128540305
+    ]
+  ],
+  "cal_fit_resid_max_V": 0.0007105286543147571,
+  "sessions": [
+    {
+      "session": 0,
+      "replicate_max_rel_err": 0.0,
+      "I_idle_mA": [
+        38.7,
+        39.09,
+        39.29
+      ],
+      "n_windows": 17
+    },
+    {
+      "session": 1,
+      "replicate_max_rel_err": 0.0,
+      "I_idle_mA": [
+        38.31,
+        38.9,
+        39.19
+      ],
+      "n_windows": 17
+    },
+    {
+      "session": 2,
+      "replicate_max_rel_err": 0.0,
+      "I_idle_mA": [
+        38.6,
+        39.09,
+        39.29
+      ],
+      "n_windows": 17
+    }
+  ],
+  "rows": 1926,
+  "q": {
+    "E_u_head_only": {
+      "net_primary_mJ": 10.68390003992558,
+      "net_corrected_mJ": 10.41591088644031,
+      "net_change_pct": -2.5083457584196722,
+      "gross_primary_mJ": 25.567400179411607,
+      "gross_corrected_mJ": 25.29941102592634,
+      "gross_change_pct": -1.0481673991283191
+    },
+    "E_u_tinyol": {
+      "net_primary_mJ": 0.7139064781928146,
+      "net_corrected_mJ": 0.696115354125446,
+      "net_change_pct": -2.4920804910476657,
+      "gross_primary_mJ": 1.7226504045680926,
+      "gross_corrected_mJ": 1.704859280500724,
+      "gross_change_pct": -1.032776239461608
+    },
+    "E_i": {
+      "net_primary_mJ": 0.2801104409047474,
+      "net_corrected_mJ": 0.2725031102818396,
+      "net_change_pct": -2.715832583154121,
+      "gross_primary_mJ": 0.6054869148568764,
+      "gross_corrected_mJ": 0.5978795842339686,
+      "gross_change_pct": -1.2563988479761035
+    },
+    "E_d_ph": {
+      "net_primary_mJ": 5.23144389728396e-05,
+      "net_corrected_mJ": 5.106686970737611e-05,
+      "net_change_pct": -2.384751303767574,
+      "gross_primary_mJ": 0.00013492248408057797,
+      "gross_corrected_mJ": 0.0001336749148151145,
+      "gross_change_pct": -0.924656312077976
+    },
+    "E_d_adwin": {
+      "net_primary_mJ": 0.0017420597513661416,
+      "net_corrected_mJ": 0.0017012898860103846,
+      "net_change_pct": -2.3403253145470426,
+      "gross_primary_mJ": 0.004629406868167838,
+      "gross_corrected_mJ": 0.004588637002812079,
+      "gross_change_pct": -0.8806714664916448
+    },
+    "E_u_replay": {
+      "net_primary_mJ": 21.14305115692116,
+      "net_corrected_mJ": 20.61487684683464,
+      "net_change_pct": -2.498098813489469,
+      "gross_primary_mJ": 50.82668826376169,
+      "gross_corrected_mJ": 50.29851395367517,
+      "gross_change_pct": -1.0391672724093137
+    }
+  },
+  "ratio_tinyol_over_head_primary": 0.06682077476623297,
+  "kappa_nd0_primary": {
+    "ph/head_only": 4.896567618317403e-06,
+    "ph/tinyol": 7.327912068436269e-05,
+    "adwin/head_only": 0.00016305466588568683,
+    "adwin/tinyol": 0.0024401792175580165,
+    "ph/replay": 2.4743088679381316e-06,
+    "adwin/replay": 8.239396189494059e-05
+  },
+  "ratio_replay_over_head_primary": 1.9789637752047364,
+  "ratio_tinyol_over_head_corrected": 0.06683192297964705,
+  "kappa_nd0_corrected": {
+    "ph/head_only": 4.902775212281839e-06,
+    "ph/tinyol": 7.335978068108152e-05,
+    "adwin/head_only": 0.00016333567986119828,
+    "adwin/tinyol": 0.0024439769586001654,
+    "ph/replay": 2.47718529132117e-06,
+    "adwin/replay": 8.252728835833977e-05
+  },
+  "ratio_replay_over_head_corrected": 1.979171775909834,
+  "block_means": {
+    "infer": {
+      "V_idle_interp": 4.891497666985186,
+      "V_corrected": 4.830045646114272,
+      "I_mA": 73.34057051120278
+    },
+    "detect": {
+      "V_idle_interp": 4.8915038426035915,
+      "V_corrected": 4.846292671997449,
+      "I_mA": 64.37880226162811
+    },
+    "adwin": {
+      "V_idle_interp": 4.891505036961334,
+      "V_corrected": 4.848431337274511,
+      "I_mA": 63.1994203909557
+    },
+    "update": {
+      "V_idle_interp": 4.891507700379732,
+      "V_corrected": 4.840631933137528,
+      "I_mA": 67.5058121688531
+    }
+  }
+}

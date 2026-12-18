@@ -1,0 +1,204 @@
+{
+  "H3": [
+    {
+      "dataset": "cwru",
+      "strategy": "head_only",
+      "adwin": {
+        "pass_": true,
+        "vs": "periodic2000",
+        "det_upd": 1.0,
+        "per_upd": 2.0,
+        "det_acc": 0.9738350361325692,
+        "per_acc": 0.9474208821330676,
+        "paired_diff_mean": 0.026463992025915695,
+        "diff_ci": [
+          0.011213555943184562,
+          0.038873660603040074
+        ]
+      },
+      "ph": {
+        "pass_": true,
+        "vs": "periodic2000",
+        "det_upd": 2.0,
+        "per_upd": 2.0,
+        "det_acc": 0.9830550710191877,
+        "per_acc": 0.9474208821330676,
+        "paired_diff_mean": 0.03563418888612011,
+        "diff_ci": [
+          0.02691253426364315,
+          0.04415649140294049
+        ]
+      },
+      "any_pass": true
+    },
+    {
+      "dataset": "cwru",
+      "strategy": "replay",
+      "adwin": {
+        "pass_": true,
+        "vs": "periodic2000",
+        "det_upd": 1.0,
+        "per_upd": 2.0,
+        "det_acc": 0.9770745078494892,
+        "per_acc": 0.9474208821330676,
+        "paired_diff_mean": 0.0312982805880887,
+        "diff_ci": [
+          0.01345626713182151,
+          0.04575130824819342
+        ]
+      },
+      "ph": {
+        "pass_": true,
+        "vs": "periodic2000",
+        "det_upd": 2.0,
+        "per_upd": 2.0,
+        "det_acc": 0.9818091203588338,
+        "per_acc": 0.9474208821330676,
+        "paired_diff_mean": 0.03807625218041362,
+        "diff_ci": [
+          0.027410914527784658,
+          0.04854223772738597
+        ]
+      },
+      "any_pass": true
+    },
+    {
+      "dataset": "cwru",
+      "strategy": "tinyol",
+      "adwin": {
+        "pass_": true,
+        "vs": "periodic2000",
+        "det_upd": 1.0,
+        "per_upd": 2.0,
+        "det_acc": 0.963119860453526,
+        "per_acc": 0.9377024669823076,
+        "paired_diff_mean": 0.025915773735360026,
+        "diff_ci": [
+          0.013705457263892207,
+          0.03613256915026168
+        ]
+      },
+      "ph": {
+        "pass_": true,
+        "vs": "periodic2000",
+        "det_upd": 2.0,
+        "per_upd": 2.0,
+        "det_acc": 0.96436581111388,
+        "per_acc": 0.9377024669823076,
+        "paired_diff_mean": 0.027759780712683747,
+        "diff_ci": [
+          0.019237478195863366,
+          0.036630949414403216
+        ]
+      },
+      "any_pass": true
+    },
+    {
+      "dataset": "gas",
+      "strategy": "head_only",
+      "adwin": {
+        "pass_": true,
+        "vs": "periodic2000",
+        "det_upd": 6.0,
+        "per_upd": 6.0,
+        "det_acc": 0.7540289639806906,
+        "per_acc": 0.7489788340141107,
+        "paired_diff_mean": -0.01415521722985516,
+        "diff_ci": [
+          -0.0807426661715559,
+          0.030701819532120388
+        ]
+      },
+      "ph": {
+        "pass_": true,
+        "vs": "periodic1000",
+        "det_upd": 9.0,
+        "per_upd": 13.0,
+        "det_acc": 0.7740809506126995,
+        "per_acc": 0.7595246936502043,
+        "paired_diff_mean": 0.019175640549572947,
+        "diff_ci": [
+          0.01610100259933156,
+          0.022250278499814334
+        ]
+      },
+      "any_pass": true
+    },
+    {
+      "dataset": "gas",
+      "strategy": "replay",
+      "adwin": {
+        "pass_": false,
+        "vs": "periodic2000",
+        "det_upd": 5.0,
+        "per_upd": 6.0,
+        "det_acc": 0.6034905310063127,
+        "per_acc": 0.6937987374675083,
+        "paired_diff_mean": -0.0431786112142592,
+        "diff_ci": [
+          -0.12095061269959154,
+          0.024582250278499806
+        ]
+      },
+      "ph": {
+        "pass_": false,
+        "vs": "periodic1000",
+        "det_upd": 8.0,
+        "per_upd": 13.0,
+        "det_acc": 0.7165243223171185,
+        "per_acc": 0.7275157816561456,
+        "paired_diff_mean": 0.011927218715187515,
+        "diff_ci": [
+          -0.012788711474192315,
+          0.03575194949870029
+        ]
+      },
+      "any_pass": false
+    },
+    {
+      "dataset": "gas",
+      "strategy": "tinyol",
+      "adwin": {
+        "pass_": false,
+        "vs": "periodic2000",
+        "det_upd": 3.0,
+        "per_upd": 6.0,
+        "det_acc": 0.5373189751206833,
+        "per_acc": 0.6818418121054586,
+        "paired_diff_mean": -0.09907166728555515,
+        "diff_ci": [
+          -0.18367619754920167,
+          -0.01446713702190867
+        ]
+      },
+      "ph": {
+        "pass_": false,
+        "vs": "periodic1000",
+        "det_upd": 8.0,
+        "per_upd": 13.0,
+        "det_acc": 0.5650204233197178,
+        "per_acc": 0.6714444857036762,
+        "paired_diff_mean": -0.05109543260304489,
+        "diff_ci": [
+          -0.12732268845154096,
+          0.021062012625324943
+        ]
+      },
+      "any_pass": false
+    }
+  ],
+  "H3_verdict_per_dataset": {
+    "cwru": {
+      "strategies_passing": 3,
+      "of": 3,
+      "pass_": true
+    },
+    "gas": {
+      "strategies_passing": 1,
+      "of": 3,
+      "pass_": false
+    }
+  },
+  "H3_pass": true,
+  "excluded_seeds": []
+}
